@@ -24,7 +24,7 @@ python -m venv .env
 
 Linux / MacOS
 ```bash
-python -m venv .env
+python3 -m venv .env
 . ./.env/bin/activate
 ```
 
