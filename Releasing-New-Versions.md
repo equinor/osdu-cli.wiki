@@ -6,5 +6,7 @@ WIP...
 * Push a tag in the format _releases/v0.0.x_ where teh version number matches that entered in the code above. This will automatically build and deploy to test.pypi.org
 * Manual test in a python environment from test.pypi.org
 
-  pip install -i https://test.pypi.org/simple/ osducli
+  ```pip install -i https://test.pypi.org/simple/ osducli```
+
+  Note: You may get errors that certain dependencies don't exist. This is because these are only available on pypi.org and not in the test channel. You should install these manually before the above to resolve this.
 * Manually run the release action when satisfied
