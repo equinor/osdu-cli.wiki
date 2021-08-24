@@ -9,4 +9,4 @@ WIP...
   ```pip install -i https://test.pypi.org/simple/ osducli```
 
   Note: You may get errors that certain dependencies don't exist. This is because these are only available on pypi.org and not in the test channel. You should install these manually before the above to resolve this.
-* Manually run the release action when satisfied
+* Create a new release from the tag when you are done which will publish to pypi.org
