@@ -1,6 +1,6 @@
 WIP...
 
-* Ensure you have updated the version number in osducli\__init__.py
+* Ensure you have updated the version number in osducli/\_\_init\_\_.py
 * Update the change log in README.rst
 * Run tox locally to verify, lint and run tests
 * Push a tag in the format _releases/v0.0.x_ where teh version number matches that entered in the code above. This will automatically build and deploy to test.pypi.org
