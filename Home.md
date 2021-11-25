@@ -1,1 +1,1 @@
-Welcome to the osdu-cli wiki!
+Moved to https://community.opengroup.org/osdu/platform/data-flow/data-loading/osdu-cli
